@@ -1,0 +1,53 @@
+Nom du journal :Microsoft-Windows-Diagnostics-Performance/Operational
+Source :       Microsoft-Windows-Diagnostics-Performance
+Date :         31/05/2025 14:34:29
+ID de l’événement :101
+Catégorie de la tâche :Analyse des performances de démarrage
+Niveau :       Erreur
+Mots clés :    Journal des événements
+Utilisateur :  SERVICE LOCAL
+Ordinateur :   DESKTOP-LJ63KS1
+Description :
+Le démarrage de cette application a été plus long que l’habitude ce qui a entraîné une dégradation des performances du processus de démarrage du système : 
+    Nom du fichier		:	MsMpEng.exe
+    Nom convivial		:	Antimalware Service Executable
+    Version		:	4.18.25040.2 (82640e7cfde5ee75f6010c8d2c06272146d2bb6b)
+    Durée totale		:	38332ms
+    Durée de la dégradation	:	23808ms
+    Heure de l’incident (UTC)	:	‎2025‎-‎05‎-‎31T11:02:37.065243900Z
+XML de l’événement :
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+    <Provider Name="Microsoft-Windows-Diagnostics-Performance" Guid="{cfc18ec0-96b1-4eba-961b-622caee05b0a}" />
+    <EventID>101</EventID>
+    <Version>1</Version>
+    <Level>2</Level>
+    <Task>4002</Task>
+    <Opcode>33</Opcode>
+    <Keywords>0x8000000000010000</Keywords>
+    <TimeCreated SystemTime="2025-05-31T11:04:29.0497991Z" />
+    <EventRecordID>57</EventRecordID>
+    <Correlation ActivityID="{84be87e5-d21b-0000-012d-c2841bd2db01}" />
+    <Execution ProcessID="4156" ThreadID="4404" />
+    <Channel>Microsoft-Windows-Diagnostics-Performance/Operational</Channel>
+    <Computer>DESKTOP-LJ63KS1</Computer>
+    <Security UserID="S-1-5-19" />
+  </System>
+  <EventData>
+    <Data Name="StartTime">2025-05-31T11:02:37.0652439Z</Data>
+    <Data Name="NameLength">12</Data>
+    <Data Name="Name">MsMpEng.exe</Data>
+    <Data Name="FriendlyNameLength">31</Data>
+    <Data Name="FriendlyName">Antimalware Service Executable</Data>
+    <Data Name="VersionLength">56</Data>
+    <Data Name="Version">4.18.25040.2 (82640e7cfde5ee75f6010c8d2c06272146d2bb6b)</Data>
+    <Data Name="TotalTime">38332</Data>
+    <Data Name="DegradationTime">23808</Data>
+    <Data Name="PathLength">78</Data>
+    <Data Name="Path">C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.25040.2-0\MsMpEng.exe</Data>
+    <Data Name="ProductNameLength">37</Data>
+    <Data Name="ProductName">Microsoft® Windows® Operating System</Data>
+    <Data Name="CompanyNameLength">22</Data>
+    <Data Name="CompanyName">Microsoft Corporation</Data>
+  </EventData>
+</Event>
